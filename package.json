@@ -1,0 +1,32 @@
+{
+  "name": "obsidian-cli-api",
+  "version": "1.0.0",
+  "description": "HTTP API server for Obsidian CLI - access your vault via REST endpoints",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": ["obsidian", "api", "rest", "cli", "vault", "notes", "http", "server"],
+  "author": "MYSELF-SAYAN",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MYSELF-SAYAN/obsidian_cli_api"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
